@@ -6,7 +6,8 @@
             <text_main>Prestige Surgical Arts</text_main>
             <text_sub>Implant Center</text_sub>
             <icon>Calendar</icon>
-            <image_url>images/logo.png</image_url>            
+            <image_url>images/logo.png</image_url>            
+            <image_height>90</image_height>
         </logo>
         <colors>
             <primary>#AE8E3D</primary>
